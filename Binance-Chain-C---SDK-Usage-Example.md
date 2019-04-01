@@ -24,12 +24,10 @@ auto result = signer.build();
 * Sign a Transaction
 ```c++
 auto signer = Signer(order);
-    signer.chainId = "chain-bnb";
-    signer.accountNumber = 12;
-    signer.sequence = 35;
-    signer.source = 1;
-
-    signer.privateKey = parse_hex("90335b9d2153ad1a9799a3ccc070bd64b4164e9642ee1dd48053c33f9a3a05e9");
-
-    auto signature = signer.sign();
+signer.chainId = "chain-bnb";
+signer.accountNumber = 12;
+signer.sequence = 35;
+signer.source = 1;
+signer.privateKey = parse_hex("90335b9d2153ad1a9799a3ccc070bd64b4164e9642ee1dd48053c33f9a3a05e9");
+auto signature = signer.sign();
 ```
